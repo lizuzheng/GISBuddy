@@ -1,12 +1,12 @@
 # GIS看图王 · GISBuddy
 
-**简体中文**　/　[English](README.en.md)　·　[官网下载 Windows 版](https://www.gisutils.cn/#download)　·　[支持格式与服务](https://www.gisutils.cn/formats/)
+**简体中文**　/　[English](README.en.md)　·　[官网下载 Windows 版](https://www.gisutils.cn/#download)　·　[支持格式与服务](https://www.gisutils.cn/formats/)　·　[微信公众号](#微信公众号)
 
 收到一份 MXD、一整套航测成果，或是几百万个建筑轮廓？用 **GIS看图王** 在 Windows 上直接看本地文件。无需安装 ArcMap 就能查看 MXD 和配套数据，打开 FileGDB 文件夹还能按需选择图层、查看属性。
 
-[![播放《从点到城》90 秒宣传片](gisbuddy-cover.webp)](https://github.com/lizuzheng/GISBuddy/releases/tag/film-90s)
+https://github.com/user-attachments/assets/8ff3cc27-0acd-4f39-aa1e-c81c2f51e67f
 
-**[观看《从点到城》](https://github.com/lizuzheng/GISBuddy/releases/tag/film-90s)**　·　[下载 90 秒高清短片](https://github.com/lizuzheng/GISBuddy/releases/download/film-90s/GISBuddy-90s-810p.mp4)　·　[取用虚构地块示例](Parcels.zip?raw=true)
+**[观看《从点到城》](https://github.com/lizuzheng/GISBuddy/releases/tag/film-90s)**　·　[下载 90 秒高清短片](https://github.com/lizuzheng/GISBuddy/releases/download/film-90s/GISBuddy-90s-WeChat.mp4)　·　[下载地块示例](Parcels.zip?raw=true)
 
 <details>
 <summary>按时间找镜头　·　MXD、640 万个面要素、全景照片和实景三维</summary>
@@ -19,7 +19,7 @@
 | 00:24 | 在正射影像上看清路面标线，再转动一张上海外滩全景照片。 |
 | 00:40 | 点选 IFC 屋顶查构件属性，环绕超图 S3M 建筑。 |
 | 00:50 | 沿 3D Tiles 街区推进，再从 OSGB 园区上空俯瞰楼阁。 |
-| 01:14 | 分四页浏览地图、影像、三维、图纸等格式与服务。 |
+| 01:14 | 分四页查看支持格式与服务，扫描右侧二维码关注 GISBuddy。 |
 
 短片结合实机操作与渲染镜头，部分画面经过调速。文件大小和要素数仅描述演示样本，片段时长不代表实际加载时间。
 
@@ -46,7 +46,15 @@
 
 图中还展示了独立的校园 DXF 和桥梁 LAS 虚构示例。下载包只包含本次练习用的地块。
 
+## 微信公众号
+
+<p><img src="wechat-qr.webp" width="188" height="188" alt="GISBuddy 微信公众号二维码"></p>
+
+用微信扫码，或在「公众号」中搜索 **GISBuddy**，获取版本更新、看图技巧和客服支持。
+
+[产品官网](https://www.gisutils.cn/)　·　联系邮箱 [gisbuddy@qq.com](mailto:gisbuddy@qq.com)
+
 ## 短片素材
 
 - 上海外滩全景照片 [Shanghai Bund](https://polyhaven.com/a/shanghai_bund) 由 Greg Zaal 创作，来自 Poly Haven，采用 [CC0](https://polyhaven.com/license)。
-- 超图 S3M 镜头取自 [SuperMap/s3m-spec 的 CBD 示例](https://github.com/SuperMap/s3m-spec/tree/462cf06b95857fe2410dce9aecbfd8e4c16e84fc/S3M_SDK/S3M_JS/data/CBD)，采用 [Apache 2.0 许可](https://github.com/SuperMap/s3m-spec/blob/462cf06b95857fe2410dce9aecbfd8e4c16e84fc/LICENSE)。所用样本缺少一个高精度分块，画面展示可加载的建筑主体。
+- 超图 S3M 镜头取自 [SuperMap/s3m-spec 的 CBD 示例](https://github.com/SuperMap/s3m-spec/tree/462cf06b95857fe2410dce9aecbfd8e4c16e84fc/S3M_SDK/S3M_JS/data/CBD)，采用 [Apache 2.0 许可](https://github.com/SuperMap/s3m-spec/blob/462cf06b95857fe2410dce9aecbfd8e4c16e84fc/LICENSE)。画面展示样本中的建筑主体。

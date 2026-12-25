@@ -1,12 +1,12 @@
 # GISBuddy · GIS看图王
 
-[简体中文](README.md)　/　**English**　·　[Download for Windows](https://www.gisutils.cn/en/#download)　·　[Supported formats](https://www.gisutils.cn/en/#formats)
+[简体中文](README.md)　/　**English**　·　[Download for Windows](https://www.gisutils.cn/en/#download)　·　[Supported formats](https://www.gisutils.cn/en/#formats)　·　[WeChat](#wechat)
 
 **GISBuddy** opens maps, survey files and engineering models on your Windows desktop. View an MXD with its source data without installing ArcMap, pick layers from a FileGDB folder, or zoom from an entire city to individual building footprints. Your local files stay on your computer.
 
-[![Play From Points to a City, a 90-second tour of GISBuddy](gisbuddy-cover.webp)](https://github.com/lizuzheng/GISBuddy/releases/tag/film-90s)
+https://github.com/user-attachments/assets/8ff3cc27-0acd-4f39-aa1e-c81c2f51e67f
 
-**[Watch the film](https://github.com/lizuzheng/GISBuddy/releases/tag/film-90s)**　·　[Download the 90-second video](https://github.com/lizuzheng/GISBuddy/releases/download/film-90s/GISBuddy-90s-810p.mp4)　·　[Get the sample parcels](Parcels.zip?raw=true)
+**[Watch the film](https://github.com/lizuzheng/GISBuddy/releases/tag/film-90s)**　·　[Download the 90-second video](https://github.com/lizuzheng/GISBuddy/releases/download/film-90s/GISBuddy-90s-WeChat.mp4)　·　[Get the sample parcels](Parcels.zip?raw=true)
 
 <details>
 <summary>Find a scene · MXD, 6.4 million polygons, panoramas and 3D cities</summary>
@@ -19,7 +19,7 @@
 | 00:24 | Inspect road markings in an orthophoto, then look around Shanghai’s Bund in a panoramic photo. |
 | 00:40 | Select a roof in an IFC model to see its properties, then orbit a SuperMap S3M building. |
 | 00:50 | Fly through a 3D Tiles neighborhood and descend toward a pavilion in an OSGB scene. |
-| 01:14 | Browse four screens of supported formats and services, from maps and imagery to 3D models and drawings. |
+| 01:14 | Browse four screens of supported formats and services. Scan the WeChat code for product updates. |
 
 The film combines screen recordings and rendered sequences. Some shots have been retimed. File sizes and feature counts describe the samples shown. Clip duration does not measure loading time.
 
@@ -46,7 +46,15 @@ Select the parcel layer and press **Ctrl + T** to open the attribute table. Find
 
 The campus DXF and bridge LAS are separate fictional examples. The archive contains only the sample parcels.
 
+## WeChat
+
+<p><img src="wechat-qr.webp" width="188" height="188" alt="QR code for the GISBuddy WeChat Official Account"></p>
+
+For product updates, viewing tips and support, scan the code in WeChat or search for **GISBuddy** under Official Accounts.
+
+[Product website](https://www.gisutils.cn/en/) · [Support by email](mailto:gisbuddy@qq.com) · **gisbuddy@qq.com**
+
 ## Film credits
 
 - [Shanghai Bund](https://polyhaven.com/a/shanghai_bund), a panoramic photograph by Greg Zaal, courtesy of Poly Haven. [CC0](https://polyhaven.com/license).
-- The SuperMap S3M sequence uses the [CBD sample from SuperMap/s3m-spec](https://github.com/SuperMap/s3m-spec/tree/462cf06b95857fe2410dce9aecbfd8e4c16e84fc/S3M_SDK/S3M_JS/data/CBD), released under the [Apache License 2.0](https://github.com/SuperMap/s3m-spec/blob/462cf06b95857fe2410dce9aecbfd8e4c16e84fc/LICENSE). The copy used for the film lacked one high-detail tile. The shot shows the main building geometry available in the sample.
+- The SuperMap S3M sequence uses the [CBD sample from SuperMap/s3m-spec](https://github.com/SuperMap/s3m-spec/tree/462cf06b95857fe2410dce9aecbfd8e4c16e84fc/S3M_SDK/S3M_JS/data/CBD), released under the [Apache License 2.0](https://github.com/SuperMap/s3m-spec/blob/462cf06b95857fe2410dce9aecbfd8e4c16e84fc/LICENSE). The shot shows the main building geometry available in the sample.
